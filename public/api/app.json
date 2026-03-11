@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "India",
+    "population": 1428000000,
+    "capital": "New Delhi",
+    "description": "India is a South Asian country known for its diverse culture, history, and rapidly growing economy."
+  },
+  {
+    "id": 2,
+    "name": "United States",
+    "population": 331900000,
+    "capital": "Washington, D.C.",
+    "description": "The United States is a North American country known for its global economic influence and technological innovation."
+  },
+  {
+    "id": 3,
+    "name": "United Kingdom",
+    "population": 67300000,
+    "capital": "London",
+    "description": "The United Kingdom is a European country known for its rich history, monarchy, and financial center in London."
+  },
+  {
+    "id": 4,
+    "name": "Canada",
+    "population": 38900000,
+    "capital": "Ottawa",
+    "description": "Canada is a North American country known for its natural landscapes, multicultural society, and high quality of life."
+  },
+  {
+    "id": 5,
+    "name": "Australia",
+    "population": 26400000,
+    "capital": "Canberra",
+    "description": "Australia is an island continent known for its unique wildlife, beaches, and strong economy."
+  },
+  {
+    "id": 6,
+    "name": "Germany",
+    "population": 84200000,
+    "capital": "Berlin",
+    "description": "Germany is a European country known for its engineering excellence and strong industrial economy."
+  },
+  {
+    "id": 7,
+    "name": "Japan",
+    "population": 125700000,
+    "capital": "Tokyo",
+    "description": "Japan is an East Asian country known for its advanced technology, cultural heritage, and efficient infrastructure."
+  },
+  {
+    "id": 8,
+    "name": "Brazil",
+    "population": 203100000,
+    "capital": "Brasília",
+    "description": "Brazil is a South American country known for the Amazon rainforest, football culture, and vibrant festivals."
+  },
+  {
+    "id": 9,
+    "name": "France",
+    "population": 68000000,
+    "capital": "Paris",
+    "description": "France is a Western European country known for its art, fashion, cuisine, and historical landmarks."
+  },
+  {
+    "id": 10,
+    "name": "South Korea",
+    "population": 51700000,
+    "capital": "Seoul",
+    "description": "South Korea is an East Asian country known for its advanced technology, global entertainment industry, and strong economy."
+  }
+]
